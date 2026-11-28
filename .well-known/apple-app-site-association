@@ -1,0 +1,16 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appIDs": ["P58VC3BJXW.ai.lululabs.lulu"],
+        "components": [
+          { "/": "/quicklog/*" },
+          { "/": "/invite/*" },
+          { "/": "/sleep/*" },
+          { "/": "/reset-password*" }
+        ]
+      }
+    ]
+  }
+}
